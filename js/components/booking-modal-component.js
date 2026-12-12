@@ -13,7 +13,7 @@ class BookingModalComponent extends HTMLElement {
             <div class="blackOverlay modal-overlay"></div>
             <div class="offer-modal booking-modal">
                 <div class="modal-header">
-                    <h2>Book a Caricature Event</h2>
+                    <h2>Request a Free Quote</h2>
                     <button class="close-x" aria-label="Close">&times;</button>
                 </div>
                 <div class="modal-body">
@@ -90,7 +90,7 @@ class BookingModalComponent extends HTMLElement {
                     </form>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn-submit" id="submitBooking">Submit Booking Request</button>
+                    <button type="button" class="btn-submit" id="submitBooking">Submit Quote Request</button>
                     <button type="button" class="btn-close">Close</button>
                 </div>
             </div>

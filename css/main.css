@@ -335,49 +335,183 @@ nav .fa {
   font-size: 2rem;
 }
 
+/* Eyebrow text */
+header .eyebrow{
+    font-family: 'montserrat', 'monserrat-medium', sans-serif !important;
+    font-size: 0.8em !important;
+    padding: 0 !important;
+    color: var(--black) !important;
+    text-transform: uppercase;
+}
+
+/* Two-column hero layout */
+header .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(28px, 5vw, 72px);
+    max-width: 1320px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+header h1 {
+    font-weight: 900;
+    font-family: 'chaloops-bold', sans-serif;
+    font-size: 2.5em;
+    line-height: 1.5em;
+    padding: 5px 20px;
+}
+
+header .hero-text{
+  margin: 0;
+  padding: 10px 0 !important;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    header {
+        padding: 22px 18px 32px;
+    }
+
+    header .hero-layout {
+        grid-template-columns: 1fr;
+    }
+
+    header .hero-copy {
+        padding: 14px 2px 4px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: clamp(1.85rem, 8vw, 2.5rem);
+    }
+
+    header .inside-wrapper > p:not(.eyebrow) {
+        margin: 0 auto;
+        font-size: .98rem;
+    }
+
+    header instagram-slideshow {
+        width: min(100%, 380px);
+        margin: 0 auto;
+        justify-self: center;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    header * {
+        scroll-behavior: auto;
+    }
+}
+
+/************* Instagram Slideshow *******************/
+
+instagram-slideshow {
+  display: block;
+  min-width: 0;
+}
+
+.instagram-slideshow__frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  background: #111;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, .32);
+}
+
+.instagram-slideshow__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .8s ease;
+}
+
+.instagram-slideshow__image.is-active {
+  opacity: 1;
+}
+
+.instagram-slideshow__controls {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 28px 16px 14px;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .75));
+  font: 600 .78rem 'montserrat', Arial, sans-serif;
+}
+
+.instagram-slideshow__toggle, .gallery-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 30px;
+  color: #fff;
+  background: rgba(0, 0, 0, .45);
+  cursor: pointer;
+  font: 600 .78rem 'montserrat', Arial, sans-serif;
+}
+
+.instagram-slideshow__toggle:hover, .gallery-control:hover {
+  background: #fff;
+  color: #171717;
+}
+
 
 
 /************* Dropdowns *******************/
 
 .mainnav .dropdown {
-    position: relative;
+  position: relative;
 }
 
 .mainnav .dropdown-toggle {
-    display: block;
-    cursor: pointer;
+  display: block;
+  cursor: pointer;
 }
 
 .mainnav .dropdown-arrow {
-    display: inline-block;
-    font-size: 0.65em;
-    margin-left: 8px;
-    transition: transform 0.3s ease;
+  display: inline-block;
+  font-size: 0.65em;
+  margin-left: 8px;
+  transition: transform 0.3s ease;
 }
 
 .mainnav .dropdown.open .dropdown-arrow {
-    transform: rotate(180deg);
+  transform: rotate(180deg);
 }
 
 .mainnav .dropdown-menu {
-    display: none;
-    list-style: none;
-    width: 100%;
-    background-color: #f5f5f5;
+  display: none;
+  list-style: none;
+  width: 100%;
+  background-color: #f5f5f5;
 }
 
 .mainnav .dropdown.open .dropdown-menu {
-    display: block;
+  display: block;
 }
 
 .mainnav .dropdown-menu li a {
-    font-size: 1.4rem;
-    padding: 14px 0;
-    background-color: #f5f5f5;
+  font-size: 1.4rem;
+  padding: 14px 0;
+  background-color: #f5f5f5;
 }
 
 .mainnav .dropdown-menu li a:hover {
-    background-color: #ddd;
+  background-color: #ddd;
 }
 
 
@@ -696,7 +830,7 @@ hr {
   text-align: left;
 }
 
-.content img, .event-card__image img{
+.content img, .event-card__image img {
   padding: 10px;
   box-sizing: border-box;
 }
@@ -903,7 +1037,8 @@ button:hover {
   .shop .image-container {
     perspective: none;
     aspect-ratio: unset;
-    padding-bottom: 110%; /* replicates 1 / 1.1 ratio */
+    padding-bottom: 110%;
+    /* replicates 1 / 1.1 ratio */
     height: 0;
   }
 
@@ -1033,7 +1168,7 @@ button:hover {
 }
 
 .shop .item form .offerButton:hover {
-background-color: #AAA !important;
+  background-color: #AAA !important;
   transition: 0.3s;
 }
 
@@ -1365,7 +1500,7 @@ footer div {
     flex-direction: column;
   }
 
-  .content img, .event-card__image img{
+  .content img, .event-card__image img {
     padding: 10px 50px;
     box-sizing: border-box;
   }

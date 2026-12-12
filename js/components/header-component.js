@@ -16,10 +16,17 @@ class HeaderComponent extends HTMLElement {
                             style="width: 100%; height: auto;" width="766" height="217">
                     </picture>
                 </a>
-                <div class="inside-wrapper">
-                    <p>Hey! I’m Steven, a caricature artist creating crisp, classy, cartoonish caricatures. I offer the most affordable caricatures.<br><button onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); gtag('event', 'book_now_click'); playSound('pop');" class="hero-button">Book Now</button></p>
-                </div><!--inside wrapper-->
-                <icon-nav-component></icon-nav-component>
+                <div class="hero-layout">
+                    <div class="hero-copy">
+                        <div class="inside-wrapper">
+                            <p class="eyebrow">Live caricature entertainment</p>
+                            <h1>Give Guests a Custom Caricature to Remember</h1>
+                            <p class="hero-text">Hand-drawn caricatures that bring people together, spark laughs, and make weddings, parties, corporate events, and festivals even more memorable.<br><button onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); gtag('event', 'book_now_click'); playSound('pop');" class="hero-button">Get a Free Quote</button></p>
+                        </div><!--inside wrapper-->
+                        <icon-nav-component></icon-nav-component>
+                    </div>
+                    <instagram-slideshow></instagram-slideshow>
+                </div>
             </header>
         `;
     }

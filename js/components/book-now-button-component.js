@@ -9,7 +9,7 @@ class BookNowButtonComponent extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
             <button class="book-now-button">
-                Book Now
+                Get a Free Quote
             </button>
         `;
 
