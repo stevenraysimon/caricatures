@@ -81,7 +81,7 @@ class BlogPostComponent extends HTMLElement {
                         <div class="blog-post__cta-card">
                             <h3>Ready to Book?</h3>
                             <p>Bring Steven to your next event — parties, weddings, corporate events, and more.</p>
-                            <button onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); playSound('pop');" class="hero-button">Book Now</button>
+                            <button onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); playSound('pop');" class="hero-button">Get a Free Quote</button>
                         </div>
                         <div class="blog-post__back">
                             <a href="/blog/" class="blog-post__back-link"><i class="fa fa-arrow-left"></i> All Posts</a>
