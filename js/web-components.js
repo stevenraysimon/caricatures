@@ -2,6 +2,7 @@
 import './components/analytics-component.js';
 import './components/header-component.js';
 import './components/instagram-slideshow-component.js';
+import './components/celebrity-gallery-component.js';
 import './components/icon-nav-component.js';
 import './components/menu-component.js';
 import './components/caricature-card-component.js';
