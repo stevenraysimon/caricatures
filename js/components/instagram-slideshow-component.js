@@ -6,7 +6,7 @@ class InstagramSlideshowComponent extends HTMLElement {
         if (!this.dataset.initialized) {
             this.dataset.initialized = 'true';
 
-            const photos = Array.from({ length: 13 }, (_, index) => index + 1);
+            const photos = Array.from({ length: 14 }, (_, index) => index + 1);
 
             this.innerHTML = `
                 <div class="instagram-slideshow__frame"

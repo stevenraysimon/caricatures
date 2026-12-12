@@ -469,6 +469,12 @@ instagram-slideshow {
   color: #171717;
 }
 
+.instagram-slideshow__label{
+    font-family: 'chaloops-medium', 'chaloops', sans-serif;
+    padding: 10px 20px;
+    font-size: 1.5em;
+}
+
 
 /************* Celebrities Carousel *******************/
 
