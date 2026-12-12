@@ -368,6 +368,10 @@ header .hero-text{
   padding: 10px 0 !important;
 }
 
+header .hero-copy nav{
+  margin-top: 30px;
+}
+
 /* Mobile */
 @media (max-width: 650px) {
     header {
