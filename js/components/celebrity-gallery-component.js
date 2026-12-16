@@ -5,18 +5,18 @@ class CelebrityGalleryComponent extends HTMLElement {
         this.dataset.initialized = 'true';
 
         const celebrities = [
-            ['Gene Simmons', 'geneSimmons.webp', 'geneSimmons.jpg', 'Celebrity caricature of professional rock star Gene Simmons by Houston-based caricature artist Steven Simon'],
-            ['Cardi B', 'cardib.webp', 'cardib.jpg', 'Celebrity caricature of rapper and pop singer Cardi B by Houston-based caricature artist Steven Simon'],
-            ['Steve Harvey', 'steveharvey.webp', 'steveharvey.jpg', 'Celebrity caricature of comedian and TV host Steve Harvey by Houston-based caricature artist Steven Simon'],
-            ['Lady Gaga', 'ladygaga.webp', 'ladygaga.jpg', 'Celebrity caricature of pop singer Lady Gaga by Houston-based caricature artist Steven Simon'],
-            ['HARDY', 'hardy.webp', 'hardy.jpg', 'Celebrity caricature of country singer HARDY by Houston-based caricature artist Steven Simon'],
-            ['Morgan Freeman', 'morganFreeman.webp', 'morganFreeman.jpg', 'Celebrity caricature of actor Morgan Freeman by Houston-based caricature artist Steven Simon'],
-            ['Rihanna', 'rihanna.webp', 'rihanna.jpg', 'Celebrity caricature of R&B/pop singer Rihanna by Houston-based caricature artist Steven Simon'],
-            ['Katy Perry', 'katyperry.webp', 'katyperry.jpg', 'Celebrity caricature of pop singer Katy Perry by Houston-based caricature artist Steven Simon'],
-            ['Kanye West', 'kanyeWest.webp', 'kanyeWest.jpeg', 'Celebrity caricature of rapper and producer Kanye West by Houston-based caricature artist Steven Simon'],
-            ['Billie Eilish', 'billieEilish.webp', 'billieEilish.jpg', 'Celebrity caricature of alternative pop singer Billie Eilish by Houston-based caricature artist Steven Simon'],
-            ['Nick Offerman', 'nickofferman.webp', 'nickofferman.jpg', 'Celebrity caricature of actor and comedian Nick Offerman by Houston-based caricature artist Steven Simon'],
-            ['The Big Show', 'bigshow.webp', 'bigshow.jpg', 'Celebrity caricature of professional wrestler The Big Show by Houston-based caricature artist Steven Simon']
+            ['Gene Simmons', 'geneSimmons.webp', 'geneSimmons.jpg', 'Celebrity caricature of professional rock star Gene Simmons by Dallas-based caricature artist Steven Simon'],
+            ['Cardi B', 'cardib.webp', 'cardib.jpg', 'Celebrity caricature of rapper and pop singer Cardi B by Dallas-based caricature artist Steven Simon'],
+            ['Steve Harvey', 'steveharvey.webp', 'steveharvey.jpg', 'Celebrity caricature of comedian and TV host Steve Harvey by Dallas-based caricature artist Steven Simon'],
+            ['Christopher Walken', 'christopherWalken.webp', 'christopherWalken.jpg', 'Celebrity caricature of actor Christopher Walken by Dallas-based caricature artist Steven Simon'],
+            ['Jackie Chan', 'jackie.webp', 'jackie.jpg', 'Celebrity caricature of country singer Jackie by Dallas-based caricature artist Steven Simon'],
+            ['Morgan Freeman', 'morganFreeman.webp', 'morganFreeman.jpg', 'Celebrity caricature of actor Morgan Freeman by Dallas-based caricature artist Steven Simon'],
+            ['Rihanna', 'rihanna.webp', 'rihanna.jpg', 'Celebrity caricature of R&B/pop singer Rihanna by Dallas-based caricature artist Steven Simon'],
+            ['Katy Perry', 'katyperry.webp', 'katyperry.jpg', 'Celebrity caricature of pop singer Katy Perry by Dallas-based caricature artist Steven Simon'],
+            ['Kanye West', 'kanyeWest.webp', 'kanyeWest.jpeg', 'Celebrity caricature of rapper and producer Kanye West by Dallas-based caricature artist Steven Simon'],
+            ['Billie Eilish', 'billieEilish.webp', 'billieEilish.jpg', 'Celebrity caricature of alternative pop singer Billie Eilish by Dallas-based caricature artist Steven Simon'],
+            ['Nick Offerman', 'nickofferman.webp', 'nickofferman.jpg', 'Celebrity caricature of actor and comedian Nick Offerman by Dallas-based caricature artist Steven Simon'],
+            ['The Big Show', 'bigshow.webp', 'bigshow.jpg', 'Celebrity caricature of professional wrestler The Big Show by Dallas-based caricature artist Steven Simon']
         ];
 
         const slides = celebrities.map(([name, webp, jpg, alt], index) => `
