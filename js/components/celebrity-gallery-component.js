@@ -11,7 +11,7 @@ class CelebrityGalleryComponent extends HTMLElement {
             ['Christopher Walken', 'christopherWalken.webp', 'christopherWalken.jpg', 'Celebrity caricature of actor Christopher Walken by Dallas-based caricature artist Steven Simon'],
             ['Jackie Chan', 'jackie.webp', 'jackie.jpg', 'Celebrity caricature of country singer Jackie by Dallas-based caricature artist Steven Simon'],
             ['Morgan Freeman', 'morganFreeman.webp', 'morganFreeman.jpg', 'Celebrity caricature of actor Morgan Freeman by Dallas-based caricature artist Steven Simon'],
-            ['Rihanna', 'rihanna.webp', 'rihanna.jpg', 'Celebrity caricature of R&B/pop singer Rihanna by Dallas-based caricature artist Steven Simon'],
+            ['Cynthia Erivo', 'cynthiaErivo.webp', 'cynthiaErivo.jpg', 'Celebrity caricature of actress Cynthia Erivo by Dallas-based caricature artist Steven Simon'],
             ['Katy Perry', 'katyperry.webp', 'katyperry.jpg', 'Celebrity caricature of pop singer Katy Perry by Dallas-based caricature artist Steven Simon'],
             ['Kanye West', 'kanyeWest.webp', 'kanyeWest.jpeg', 'Celebrity caricature of rapper and producer Kanye West by Dallas-based caricature artist Steven Simon'],
             ['Billie Eilish', 'billieEilish.webp', 'billieEilish.jpg', 'Celebrity caricature of alternative pop singer Billie Eilish by Dallas-based caricature artist Steven Simon'],

@@ -565,6 +565,287 @@ instagram-slideshow {
 
 
 
+/************* Pricing Section *******************/
+
+.pricing-section {
+    padding: 30px 20px;
+}
+
+.pricing-section .content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/* Header */
+
+.pricing-section .pricing-header {
+    text-align: center;
+    margin: 0 auto 40px;
+}
+
+.pricing-section .pricing-header h2 {
+    text-align: center;
+}
+
+.pricing-section .pricing-header > p:last-child {
+    text-align: center;
+    padding: 0 15px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Pricing Cards */
+
+.pricing-section .pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.pricing-section .pricing-card {
+    background: var(--white);
+    color: var(--black);
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background-color .25s ease,
+        color .25s ease;
+}
+
+.pricing-section .pricing-card h3 {
+    font-family: 'chaloops-bold', sans-serif;
+    font-size: 1.6em;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.pricing-section .pricing-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555;
+    min-height: 85px;
+    padding: 0;
+}
+
+.pricing-section .pricing-amount {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 10px;
+}
+
+.pricing-section .pricing-primary {
+    font-family: 'chaloops-bold', sans-serif;
+    font-size: 2.8em;
+    line-height: 1.2;
+}
+
+.pricing-section .pricing-plus {
+    font-size: 1.5em;
+    color: #888;
+}
+
+.pricing-section .pricing-unit {
+    font-family: 'chaloops', sans-serif;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.pricing-section .pricing-detail {
+    font-size: .95em;
+    color: #777;
+    padding: 0;
+    margin-top: 10px;
+}
+
+/* Card Hover */
+
+@media (hover: hover) and (pointer: fine) {
+    .pricing-section .pricing-card:hover {
+        background-color: var(--black);
+        color: var(--white);
+        transform: translateY(-7px);
+        box-shadow: 0 16px 35px rgba(0, 0, 0, .2);
+        cursor: pointer;
+    }
+
+    .pricing-section .pricing-card:hover p,
+    .pricing-section .pricing-card:hover .pricing-unit,
+    .pricing-section .pricing-card:hover .pricing-plus {
+        color: #ccc;
+    }
+}
+
+/* What's Included */
+
+.pricing-section .pricing-includes {
+    max-width: 600px;
+    margin: 55px auto 40px;
+    text-align: center;
+}
+
+.pricing-section .pricing-includes h3 {
+    font-family: 'chaloops-bold', sans-serif;
+    font-size: 1.9em;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.pricing-section .pricing-includes ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    text-align: left;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.pricing-section .pricing-includes li {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.pricing-section .pricing-includes li::before {
+    content: "✓";
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+/* Booking CTA */
+
+.pricing-section .pricing-booking {
+    max-width: 700px;
+    margin: 45px auto 0;
+    text-align: center;
+}
+
+.pricing-section .pricing-booking h3 {
+    font-family: 'chaloops-bold', sans-serif;
+    font-size: 2em;
+    line-height: 1.3;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.pricing-section .pricing-booking > p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.pricing-section .pricing-booking .button-panel-wrapper {
+    text-align: center;
+}
+
+.pricing-section .pricing-payment {
+    font-size: .9em !important;
+    color: #777;
+    margin-top: 15px;
+}
+
+/* Contact / Social Icons */
+
+.pricing-section icon-nav-component {
+    display: block;
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .pricing-section {
+        padding: 20px 15px;
+    }
+
+    .pricing-section .content {
+        padding: 30px 0;
+    }
+
+    .pricing-section .pricing-header {
+        margin-bottom: 25px;
+    }
+
+    .pricing-section .pricing-header h2 {
+        line-height: 1.3;
+    }
+
+    .pricing-section .pricing-header > p:last-child {
+        font-size: 1.2em;
+    }
+
+    .pricing-section .pricing-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .pricing-section .pricing-card {
+        padding: 30px 22px;
+    }
+
+    .pricing-section .pricing-card h3 {
+        font-size: 1.5em;
+    }
+
+    .pricing-section .pricing-description {
+        min-height: 0;
+    }
+
+    .pricing-section .pricing-primary {
+        font-size: 2.5em;
+    }
+
+    .pricing-section .pricing-includes {
+        margin-top: 40px;
+    }
+
+    .pricing-section .pricing-includes h3 {
+        font-size: 1.7em;
+    }
+
+    .pricing-section .pricing-includes li {
+        font-size: 1.1em;
+    }
+
+    .pricing-section .pricing-booking {
+        margin-top: 35px;
+    }
+
+    .pricing-section .pricing-booking h3 {
+        font-size: 1.7em;
+    }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .pricing-section .pricing-card,
+    .pricing-section .pricing-card * {
+        transition: none;
+    }
+}
+
+
+
+
+
 /************* Dropdowns *******************/
 
 .mainnav .dropdown {

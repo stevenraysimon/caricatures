@@ -102,6 +102,101 @@
     <celebrity-gallery></celebrity-gallery>
 
     <div class="home">
+      
+      
+
+
+      <div id="pricing" class="information pricing-section">
+          <a name="pricing"></a>
+
+          <div class="content">
+
+              <div class="pricing-header">
+                  <p class="eyebrow">SIMPLE PRICING</p>
+                  <h2>Simple, Flexible Pricing</h2>
+                  <p>
+                      Every event is different. Choose the option that works best
+                      for your celebration, and let's make it memorable!
+                  </p>
+              </div>
+
+              <div class="pricing-cards">
+
+                  <div class="pricing-card">
+                      <h3>Per Drawing</h3>
+
+                      <p class="pricing-description">
+                          A flexible option for events where you pay based on
+                          the number of guests drawn.
+                      </p>
+
+                      <div class="pricing-amount">
+                          <span class="pricing-primary">$50</span>
+                          <span class="pricing-plus">+</span>
+                          <span class="pricing-primary">$15</span>
+                      </div>
+
+                      <p class="pricing-detail">
+                          Travel fee + per person drawn
+                      </p>
+                  </div>
+
+                  <div class="pricing-card">
+                      <h3>Hourly Booking</h3>
+
+                      <p class="pricing-description">
+                          Enjoy live caricature entertainment throughout
+                          your event for one flat hourly rate.
+                      </p>
+
+                      <div class="pricing-amount">
+                          <span class="pricing-primary">$100</span>
+                          <span class="pricing-unit">/ hour</span>
+                      </div>
+
+                      <p class="pricing-detail">
+                          2-hour minimum
+                      </p>
+                  </div>
+
+              </div>
+
+              <div class="pricing-includes">
+                  <h3>Every Booking Includes</h3>
+
+                  <ul>
+                      <li>Live, hand-drawn caricatures</li>
+                      <li>All drawing supplies and equipment</li>
+                      <li>Individual keepsakes for your guests</li>
+                      <li>Fun, interactive entertainment</li>
+                  </ul>
+              </div>
+
+              <div class="pricing-booking">
+                  <h3>Ready to Plan Your Event?</h3>
+
+                  <p>
+                      Tell me a little about your event, and I'll put together
+                      a personalized quote!
+                  </p>
+
+                  <div class="button-panel-wrapper">
+                      <button
+                          onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); gtag('event', 'book_now_click'); playSound('pop');"
+                          class="hero-button">
+                          Get a Free Quote
+                      </button>
+                  </div>
+
+                  <p class="pricing-payment">
+                      A secure payment link is provided to reserve your date.
+                      Payment is required in advance to confirm your booking.
+                  </p>
+              </div>
+          </div>
+      </div>
+      <!--pricing-->
+
       <div id="shopping" class="information">
         <a name="shopping"></a>
         <div class="content flex">
@@ -129,34 +224,6 @@
       </div>
       <!--shopping-->
 
-      <div id="pricing" class="information">
-        <a name="pricing"></a>
-        <div class="content flex">
-          <div>
-            <picture>
-              <source srcset="images/pricing.webp" type="image/webp" sizes="(max-width: 600px) 80vw, 300px" width="300"
-                height="300">
-              <img src="images/pricing.png" title="Steven Simon drawing a caricature"
-                alt="Steven Simon drawing a caricature" style="max-width: 300px; width: 100%; height: auto;" width="300"
-                height="300" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <div class="text">
-            <h2>Pricing</h2>
-            <p><strong>Option A:</strong> $50 plus $15 per person charge<br><strong>Option B:</strong> $100 per hour
-              with
-              a
-              2 hour minimum</p>
-            <div class="button-panel-wrapper">
-              <button onclick="document.dispatchEvent(new CustomEvent('openBookingModal')); gtag('event', 'book_now_click'); playSound('pop');"
-                class="hero-button">Get a Free Quote</button>
-            </div>
-            <icon-nav-component></icon-nav-component>
-          </div>
-        </div>
-        <!--content-->
-      </div>
-      <!--pricing-->
 
       <div id="travel" class="information">
         <a name="travel"></a>
